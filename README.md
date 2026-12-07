@@ -24,25 +24,29 @@ Zusätzliche Programme werden nicht gebraucht: Datenbank (MariaDB) und PHP sind 
 ## Funktionen
 
 - **Fünf Kategorien:** Hardware, Komponente, Kabel, Adapter und Software
-- **Inventargruppen** (z. B. Notebook, Beamer) mit bis zu drei eigenen Zusatzfeldern wie Seriennummer oder Anschluss
-- **Einträge** mit Bezeichnung, Bestand und Standort; Bestand 0 bleibt als Datensatz erhalten
+- **Unterkategorien:** Hardware ist gegliedert in PC, Server, Drucker, Netzwerkgerät, Peripherie und Mobile Endgeräte – mit vorbelegten Gerätearten wie Desktop-PC, Switch oder Smartphone. Eigene Unterkategorien lassen sich jederzeit anlegen.
+- **Merkmale:** passende Eigenschaften je Geräteart, z. B. Prozessor, Arbeitsspeicher oder Anschlüsse – als Auswahlliste, Zahl mit Einheit oder Text
+- **Einträge** mit Bezeichnung, Modell, Bestand, Standort und bis zu drei eigenen Zusatzfeldern wie Seriennummer
 - **Standorte** mit Adresse, **Räume** nach Etage und **Arbeitsplätze**
 - **Personen** mit eigener Kennung – Geräte lassen sich Personen und Arbeitsplätzen zuordnen
-- **Suche, Filter und Sortierung**, Tabellen- oder Kachelansicht, Befehlspalette mit `Strg + K`
-- **Kennzahlen** zu Bestand, leeren Einträgen, Gruppen und Standorten
-- **Dunkel- und Hellmodus**
-- **JSON-Sicherung** des gesamten Datenbestands zum Herunterladen
+- **Netzwerk:** Verbindungen zwischen Geräten, Komponenten, Kabeln, Adaptern und Software als Grafik
+- **Suche, Filter und Tab-Leisten**, Tabellen- oder Kachelansicht, Befehlspalette mit `Strg + K`
+- **Automatisches Speichern** jeder Änderung
+- **Export** als JSON (Sicherung) und CSV (z. B. für Excel)
+- **Dunkel- und Hellmodus**, Option „Bewegung reduzieren“
 
 ## Deine Daten
 
 - Alle Daten liegen auf deinem PC unter `%APPDATA%\Inventar`.
 - Die Datenbank ist nur auf dem eigenen Rechner erreichbar (`127.0.0.1`) und durch ein zufälliges Passwort geschützt, das bei der Installation entsteht.
-- Die App sendet keine Daten ins Internet.
+- Die App sendet keine Daten ins Internet. Sie fragt nur bei GitHub nach, ob es eine neue Version gibt.
 - Beim Deinstallieren bleibt der Datenordner erhalten. Wer alles entfernen möchte, löscht `%APPDATA%\Inventar` von Hand.
 
 ## Updates
 
-Neue Versionen erscheinen unter [Releases](https://github.com/Tivi-Dev/inventar./releases). Zum Aktualisieren einfach den neuen Installer ausführen – deine Daten bleiben erhalten und werden beim ersten Start automatisch auf den neuen Stand gebracht.
+Ab Version 1.1.0 aktualisiert sich die App **automatisch**: Sie sucht beim Start und alle 6 Stunden nach einer neuen Version, lädt sie im Hintergrund und fragt dann „Jetzt neu starten“ oder „Später“. Deine Daten bleiben dabei erhalten.
+
+**Von Version 1.0.0:** 1.0.0 kann sich noch nicht selbst aktualisieren. Einmal den [neuesten Installer](https://github.com/Tivi-Dev/inventar./releases/latest) herunterladen und ausführen – danach kommen Updates von selbst.
 
 ## Häufige Fragen
 
