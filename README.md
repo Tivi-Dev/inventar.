@@ -31,9 +31,6 @@ wo etwas steht, wie viel davon da ist und wer es benutzt.
 
 </div>
 
-> [!NOTE]
-> Die Bilder zeigen den aktuellen Entwicklungsstand. Einige Teile (Gruppenbaum, neue Einstellungen, Werkzeugleiste der Netzwerkkarte) kommen erst mit der nächsten Version.
-
 ---
 
 ## 📸 Einblicke
@@ -108,11 +105,11 @@ wo etwas steht, wie viel davon da ist und wer es benutzt.
 | 📤 **Export & Import** | JSON (Sicherung) und CSV (z. B. für Excel); JSON-Import hinzufügen oder ersetzen |
 | 🌗 **Dunkel & Hell** | dazu „Bewegung reduzieren“ |
 
-### 🚀 In der nächsten Version
+### 🆕 Neu in 1.3
 
-- 🌳 Gerätearten als **Baum**, Einstellungen mit Menü links
 - 🗄️ **Automatische Sicherung** täglich, an gewählten Wochentagen, wöchentlich oder monatlich – in einen frei wählbaren Ordner
 - 🔄 **Updates** in den Einstellungen: Status, „Jetzt prüfen“, automatische Suche abschaltbar
+- 🌳 Gerätearten als **Baum**, Einstellungen mit Menü links
 - ⚠️ **Mindestbestand** mit Hinweis „Knapp“, Vorgaben für neue Einträge
 - 🎨 **Mehr Darstellung:** Design nach System, Akzentfarbe, Schriftgröße, kompakte Ansicht, Startseite
 - 🧰 **Werkzeugleiste** auf der Netzwerkkarte: Knicke setzen, Beschriftungen fixieren, Legende ein/aus, Raster
@@ -172,7 +169,7 @@ Jede Installation hat ihren eigenen Datenbestand. Daten lassen sich über die JS
 <details>
 <summary><b>Wie sichere ich meine Daten?</b></summary>
 <br>
-Regelmäßig unter <b>Einstellungen → Export</b> die JSON-Sicherung herunterladen. Vor dem Ersetzen des Bestands per Import legt die App selbst eine Sicherung an.
+Ab Version 1.3 sichert die App automatisch (Standard: täglich nach <code>Dokumente\Inventar-Sicherungen</code>). Rhythmus, Ordner und Anzahl stellst du unter <b>Einstellungen → Automatische Sicherung</b> ein. Zusätzlich lässt sich unter <b>Einstellungen → Export</b> jederzeit eine JSON-Sicherung herunterladen.
 </details>
 
 ---
