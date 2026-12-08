@@ -1,4 +1,9 @@
-# inventar.
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="bilder/logo-inventar-weiss.png">
+    <img src="bilder/logo-inventar.png" alt="inventar." width="320">
+  </picture>
+</h1>
 
 **Inventarverwaltung für Schulen und kleine Organisationen – als Windows-Desktop-App.**
 
