@@ -105,14 +105,15 @@ wo etwas steht, wie viel davon da ist und wer es benutzt.
 | 📤 **Export & Import** | JSON (Sicherung) und CSV (z. B. für Excel); JSON-Import hinzufügen oder ersetzen |
 | 🌗 **Dunkel & Hell** | dazu „Bewegung reduzieren“ |
 
-### 🆕 Neu in 1.3
+### 🆕 Neu in 1.4
 
-- 🗄️ **Automatische Sicherung** täglich, an gewählten Wochentagen, wöchentlich oder monatlich – in einen frei wählbaren Ordner
-- 🔄 **Updates** in den Einstellungen: Status, „Jetzt prüfen“, automatische Suche abschaltbar
-- 🌳 Gerätearten als **Baum**, Einstellungen mit Menü links
-- ⚠️ **Mindestbestand** mit Hinweis „Knapp“, Vorgaben für neue Einträge
-- 🎨 **Mehr Darstellung:** Design nach System, Akzentfarbe, Schriftgröße, kompakte Ansicht, Startseite
-- 🧰 **Werkzeugleiste** auf der Netzwerkkarte: Knicke setzen, Beschriftungen fixieren, Legende ein/aus, Raster
+- 🔌 **Anschlüsse:** Kabel und Adapter mit Anschluss A/B und Länge, Geräte mit ihren Anschlüssen – passt ein Kabel nicht oder ist alles belegt, wird die Verbindung rot markiert
+- 🧩 **Verbaute Komponenten:** „Verbaut in …“ je Stück; ihre Anschlüsse zählen zum Gerät, die Tabelle zeigt „Verbaut in“ bzw. „Enthält“, Filter „Nicht verbaut“
+- 📶 **Funkverbindungen** (WLAN, Bluetooth, Powerline …) und **Wanddosen** (Strom, TAE, LAN …) auf der Netzwerkkarte
+- 🅰️ **Verschiedene Geräte** in einem Eintrag als Komponente A, B … (z. B. Powerline-Set)
+- 🗺️ **Netzwerkkarte:** dunkle Karte, Anschlusspunkte, Größe ändern, Adapter docken an
+- 🔔 **Neuigkeiten** im Menü und **Update-Meldung** unten rechts – nie mitten in der Arbeit
+- 📁 Eigene Dateien im Programmordner bleiben bei Installation und Update erhalten
 
 ---
 
